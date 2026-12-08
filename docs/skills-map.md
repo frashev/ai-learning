@@ -15,11 +15,11 @@ Status tags: **proven** (primary sources plus practice), **depends** (useful in 
 ## Demand
 
 <!-- sync:demand -->
-Generated 2026-12-06 by a script from two job-ad scans; counts are keyword matches, not a survey.
+Generated 2026-12-08 by a script from two job-ad scans; counts are keyword matches, not a survey.
 
 **Worldwide / remote AI roles** (363 ads, scan of 2026-12-04): agents 155, Python 134, AWS 73, TypeScript 60, Kubernetes 56, Anthropic/Claude 49, SQL 43, Azure 42, GCP 40, PyTorch 35, Docker 35, MCP 30, evals 22, RAG 21, OpenAI API 20, Java 20, Rust 16, fine-tuning 15, LLMOps/MLOps 14, computer vision 12.
 
-**One local market, QA and AI roles** (394 ads, 2026-12-06; title, role and technology fields): python 121, azure 60, ci/cd 57, llm 50, typescript 33, agent 31, kubernetes 29, rag 29, machine learning 27, docker 25, aws 25, langchain 22, playwright 21, langgraph 16, claude 14, selenium 13, openai 11, appium 11, postman 11, jenkins 10, pytest 8, mcp 7, cypress 3.
+**One local market, QA and AI roles** (402 ads, 2026-12-08; title, role and technology fields): python 121, azure 60, ci/cd 57, llm 50, typescript 33, agent 31, kubernetes 29, rag 29, machine learning 27, docker 25, aws 25, langchain 22, playwright 21, langgraph 16, claude 14, selenium 13, openai 11, appium 11, postman 11, jenkins 10, pytest 8, mcp 7, cypress 3.
 <!-- /sync:demand -->
 
 Reading: Python, CI/CD and one cloud are table stakes. LLM, RAG, agents and MCP are the growth area. Playwright stays the core test tool. Evals and test automation show up explicitly in AI roles.
