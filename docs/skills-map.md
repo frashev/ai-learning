@@ -15,7 +15,7 @@ Status tags: **proven** (primary sources plus practice), **depends** (useful in 
 ## Demand
 
 <!-- sync:demand -->
-Generated 2026-12-08 by a script from two job-ad scans; counts are keyword matches, not a survey.
+Generated 2026-12-10 by a script from two job-ad scans; counts are keyword matches, not a survey.
 
 **Worldwide / remote AI roles** (363 ads, scan of 2026-12-04): agents 155, Python 134, AWS 73, TypeScript 60, Kubernetes 56, Anthropic/Claude 49, SQL 43, Azure 42, GCP 40, PyTorch 35, Docker 35, MCP 30, evals 22, RAG 21, OpenAI API 20, Java 20, Rust 16, fine-tuning 15, LLMOps/MLOps 14, computer vision 12.
 
